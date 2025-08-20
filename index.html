@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entregable1 - Castillo - Cotizador</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Akatab:wght@700&family=Chocolate+Classical+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/main.css">
+    <meta name="description" content="Cotizador online de envíos locales por vía terrestre.">
+    <meta name="keywords" content="envíos, paquetes, courier, cotizar, javascript">
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <h1>Cotizador de envíos</h1>
+                <p>Planifica fácil</p>
+            </div>
+            <ul>
+                <li class="hide">Nuevo Usuario</li>
+                <li class="hide">Log In</li>
+                <li><a href="#cotizar">Cotizar</a></li>
+                <li class="hide">Preguntas Frecuentes</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section><!-- 1 Bienvenida e Instrucciones-->
+            <article>
+                <h2>Conoce: Cotizador de envíos</h2>
+                <p>Una herramienta práctica para ingresar los datos básicos de tus usuarios y poder cotizar el envío de tus productos.</p>
+                <h3>Instrucciones de uso:</h3>
+                <p>Lee atentamente cada instrucción antes de comenzar. Una vez leídas te recomendamos seguirlas <i>paso a paso.</i></p>
+                <div>
+                    <div class="hide">
+                        <h4>Ingreso de cotizante:</h4>
+                        <ol>
+                            <li><b>Presiona el botón Nuevo Usuario:</b> Aquí te preguntará por el nombre que quieres que usemos al interactuar contigo. Evita el uso de mayúsculas y caracteres especiales.</li>
+                            <li><b>Constraseña:</b> La contraseña debe tener <b><i>4 dígitos</i></b>, uno de ellos en <b><i>Mayúscula</i></b>, al menos 1 <b><i>caracter especial</i></b> y mínimo un <b><i>número</i></b>.</li>
+                            <li><b>País:</b> Con este dato podremos hacer la conversión a la moneda local y proporcionar claridad en el monto final estimado.</li>
+                            <li><b>Ciudad:</b> Recuerda que hay ciudades que tienen una tarifa más elevada, al saber la tuya podemos ayudarte a obtener un precio más cercano al real.</li>
+                        </ol>
+                        <div>
+                            <button id="">Nuevo Usuario</button>
+                            <button id="">Log In</button>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Cotizando envíos:</h4>
+                        <ol>
+                            <p>Recuerda escribir los números siguiendo el ejemplo, expresa las medidas en cms o kg, de acuerdo a lo que se solicita. </p>
+                            <li><b>Largo</b></li>
+                            <li><b>Ancho</b></li>
+                            <li><b>Alto</b></li>
+                            <li><b>Peso</b></li>
+                            <p class="hide">Si necesitas una copia de la información que se te entregue, puedes presionar la opción, enviar datos al correo.</p>
+                            <p>Los envíos pueden ser empacados en cajas, sobres, bolsas o bultos. Este cotizador solo cuenta con tarifas aplicadas a cajas y bultos, para que lo tengas en consideración al momento de llenar el formulario.</p>
+                            <p><b>*Si el paquete es superior a los 40 cms de alto, ancho y/o largo será rechazado, lo mismo en el caso que pese 20 kilos o más.</b></p>
+                            <p>Nuestros vehículos están acondicionados para paquetes de menor tamaño y peso.</p>
+                        </ol>
+                        <div>
+                            <button id="cotizar">Cotizar</button>
+                        </div>                  
+                    </div>
+                </div>
+                <p>Ahora que haz leído las instrucciones, te deseamos éxito en la cotización.</p>
+                <p class="hide">Recuerda que si te inscribes estarás participando en el sorteo secreto de nuestra web.</p>
+            </article>
+        </section>
+        <section class="hide"><!-- 2 Ingreso de usuarios -->
+            <h2></h2>
+            <table>
+                <caption></caption>
+                <thead>
+                    <tr>
+                        <th>Usuario</th>
+                        <th>Constraseña</th>
+                        <th>País</th>
+                        <th>Ciudad</th>
+                    </tr>
+                </thead>
+                <tbody id="tableClients_Body"></tbody>
+            </table>
+        </section>
+        <section><!-- 2 -->
+
+        </section>
+        <section><!-- 3 -->
+
+        </section>
+    </main>
+    <footer>
+        <p>Desarrollado por</p>
+        <a target="_blank" href="https://github.com/cilphi"></a>
+        <img src="./assets/imgs/favicon.png" alt="Isotipo del desarrollador">
+    </footer>
+    <script src="./js/index.js"></script>
+</body>
+</html>
