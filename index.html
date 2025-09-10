@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entregable1 - Castillo - Cotizador</title>
+    <title>Entregable2 - Castillo - Cotizador</title><!--Cambio de nombre para la segunda entrega-->
     <link rel="shortcut icon" href="./assets/imgs/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,8 @@
             <ul>
                 <li class="hide">Nuevo Usuario</li>
                 <li class="hide">Log In</li>
-                <li><a href="#cotizar">Cotizar</a></li>
-                <li class="hide">Preguntas Frecuentes</li>
+                <li><a href="#cotizador">Cotizar</a></li>
+                <li><a href="#revisar">Revisa tus cotizaciones</a></li>
             </ul>
         </nav>
     </header>
@@ -48,21 +48,44 @@
                             <button id="">Log In</button>
                         </div>
                     </div>
-                    <div>
+                    <div id="cotizador"><!--Cotizador-->
                         <h4>Cotizando envíos:</h4>
-                        <ol>
+                        <ul>
                             <p>Recuerda escribir los números siguiendo el ejemplo, expresa las medidas en cms o kg, de acuerdo a lo que se solicita. </p>
-                            <li><b>Largo</b></li>
-                            <li><b>Ancho</b></li>
-                            <li><b>Alto</b></li>
-                            <li><b>Peso</b></li>
-                            <p class="hide">Si necesitas una copia de la información que se te entregue, puedes presionar la opción, enviar datos al correo.</p>
+                            <form><!--Se incorpora formulario para segunda entrega-->
+                                <!--Largo-->
+                                <li>
+                                    <label for="cantidadLargo"><b>Largo</b></label>
+                                    <span>Escribe el largo en cms, ejemplo: 21.5</span>
+                                    <input type="number" id="cantidadLargo" name="cantidadLargo" min="0" max="40">
+                                </li>                                
+                                <!--Ancho-->
+                                <li>
+                                    <label for="cantidadAncho"><b>Ancho</b></label>
+                                    <span>Escribe el ancho en cms, ejemplo: 6.5</span>
+                                    <input type="number" id="cantidadAncho" name="cantidadAncho" min="0" max="40">
+                                </li>                                
+                                <!--Alto-->
+                                <li>
+                                    <label for="cantidadAlto"><b>Alto</b></label>
+                                    <span>Escribe el alto en cms, ejemplo: 19.5</span>
+                                    <input type="number" id="cantidadAlto" name="cantidadAlto" min="0" max="40">
+                                </li>
+                                <!--Peso-->
+                                <li>
+                                    <label for="cantidadPeso"><b>Peso</b></label>
+                                    <span>Escribe el peso en kg, ejemplo: 0.25</span>
+                                    <input type="number" id="cantidadPeso" name="cantidadPeso" min="0" max="20">
+                                </li>
+                                <div>
+                                    <button id="cotizar">Cotizar</button>
+                                </div>
+                            </form>
+                        </ul>
+                        <div class="disclaimer">                            
                             <p>Los envíos pueden ser empacados en cajas, sobres, bolsas o bultos. Este cotizador solo cuenta con tarifas aplicadas a cajas y bultos, para que lo tengas en consideración al momento de llenar el formulario.</p>
                             <p><b>*Si el paquete es superior a los 40 cms de alto, ancho y/o largo será rechazado, lo mismo en el caso que pese 20 kilos o más.</b></p>
                             <p>Nuestros vehículos están acondicionados para paquetes de menor tamaño y peso.</p>
-                        </ol>
-                        <div>
-                            <button id="cotizar">Cotizar</button>
                         </div>                  
                     </div>
                 </div>
@@ -70,20 +93,31 @@
                 <p class="hide">Recuerda que si te inscribes estarás participando en el sorteo secreto de nuestra web.</p>
             </article>
         </section>
-        <section class="hide"><!-- 2 Ingreso de usuarios -->
-            <h2></h2>
+        <section id="revisar"><!-- 2 Ingreso de cotizaciones -->
+            <h2>Revisa tus cotizaciones</h2>
             <table>
                 <caption></caption>
                 <thead>
                     <tr>
-                        <th>Usuario</th>
-                        <th>Constraseña</th>
-                        <th>País</th>
-                        <th>Ciudad</th>
+                        <th>N°</th>
+                        <th>Medidas</th>
+                        <th>Peso</th>
+                        <th>Valor sin descuentos</th>
+                        <th>Total a pagar</th>
                     </tr>
                 </thead>
-                <tbody id="tableClients_Body"></tbody>
+                <tbody id="tablaCotizacion"></tbody>
             </table>
+            <p>Si necesitas una copia de la información que se te entregue, puedes presionar la opción:</p>
+            <form>
+                <!--Aceptar envío-->
+                <input type="radio" id="aceptar" name="aceptar" value="aceptar">
+                <label for="aceptar"><b>Acepto, enviar datos al correo.</b></label><br>
+                <!--Correo-->
+                <label for="email">Escribe tu dirección de correo electrónico:</label>
+                <input type="email" id="email" name="email">
+                <button id="enviar">Enviar</button>
+            </form>
         </section>
         <section><!-- 2 -->
 
