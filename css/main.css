@@ -48,20 +48,22 @@ h6 {
     font-size: 1.125rem;
     color: #9B97B5;
 }
-p, a, li, td {
+p, a, li, td, input, label {
     font-family: "Chocolate Classical Sans", sans-serif;
     font-weight: 400;
     font-style: normal;
     font-size: 1rem;
     color: #3D3A58;
 }
+span {
+    font-family: "Chocolate Classical Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 0.889rem;
+    color: #AD4537;
+}
 a {
     text-decoration: none;
-}
-
-/*Esconder*/
-.hide {
-    display: none;
 }
 
 /*Header*/
@@ -81,6 +83,7 @@ header nav ul {
 }
 header nav ul li{    
     padding: 8px 24px;
+    margin-left: 16px;
     list-style: none;
     border: 2px solid #FCFCFE;
 }
@@ -110,11 +113,28 @@ main section article div div{
     border: 2px solid #AD9D37;
     padding: 16px;
 }
-main section article div div ol {
-    margin-left: 32px;
+main section article div div ul {
     display: flex;
     flex-direction: column;
     gap: 16px;
+}
+/*Formulario*/
+form {
+    box-shadow: 0 2px 8px rgba(155, 151, 181, .5);;
+    padding: 8px 16px;
+}
+input{
+    border-radius: 8px;
+    border: 1px solid #9B97B5;
+    padding: 4px;
+}
+main section article div div ul form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+main section article div div ul form li{
+    display:grid;
 }
 main section article div div div{
     border: none;
@@ -123,12 +143,48 @@ main section article div div div{
     gap: 64px;
     justify-content: center;
 }
-main section article div div div button{
+button{
     background-color: #34AD72;
     border: 2px solid #34AD72;
+    border-radius: 8px;
     color: #FCFCFE;
     padding: 8px 16px;
 }
+.disclaimer{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 2px 8px rgba(173, 103, 55, .5);
+}
+/*Tabla*/
+table {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 8px;
+    margin-bottom: 32px;
+    border-spacing: 0;
+    border-radius: 8px;
+    background-color: #9B97B5;
+    box-shadow: 0 2px 8px rgba(155, 151, 181, .5);
+    padding: 16px 32px;
+    text-align: left;
+}
+tr:hover {
+    background-color: #AD9D37;
+    border-radius: 8px;
+}
+th {
+    color: #ECEBF7;
+    padding: 8px 16px;
+    border-bottom: 2px solid #ECEBF7;
+}
+td {
+    color: #ECEBF7;
+    min-width: 250px;
+    padding: 8px 16px;
+    border-bottom: 1px solid #ECEBF7;
+}
+/*Footer*/
 footer {
     background-color: #3D3A58;
     color: #FCFCFE;
