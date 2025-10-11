@@ -34,7 +34,7 @@ h4 {
     font-size: 1.424rem;
     color: #2E2D38;
 }
-h5, th {
+h5 {
     font-family: "Akatab", sans-serif;
     font-weight: 700;
     font-style: normal;
@@ -48,7 +48,7 @@ h6 {
     font-size: 1.125rem;
     color: #9B97B5;
 }
-p, a, li, td, input, label {
+p, a, li, td, input, label, th, td {
     font-family: "Chocolate Classical Sans", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -74,16 +74,16 @@ header nav{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    padding: 8px 32px;
+    padding: 8px;
 }
 header nav ul {
     display: flex;
     flex-direction: row;
     align-items: center;
+    gap: 16px;
 }
 header nav ul li{    
     padding: 8px 24px;
-    margin-left: 16px;
     list-style: none;
     border: 2px solid #FCFCFE;
 }
@@ -150,6 +150,16 @@ button{
     color: #FCFCFE;
     padding: 8px 16px;
 }
+#cotizacionDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+#cotizacionDiv .exito {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
 .disclaimer{
     display: flex;
     flex-direction: column;
@@ -164,9 +174,9 @@ table {
     margin-bottom: 32px;
     border-spacing: 0;
     border-radius: 8px;
-    background-color: #9B97B5;
+    background-color: transparent;
     box-shadow: 0 2px 8px rgba(155, 151, 181, .5);
-    padding: 2px 4px;
+    padding: 8px;
     text-align: left;
 }
 tr:hover {
@@ -174,15 +184,14 @@ tr:hover {
     border-radius: 8px;
 }
 th {
-    color: #ECEBF7;
+    color: #2E2D38;
     padding: 2px 4px;
-    border-bottom: 2px solid #ECEBF7;
+    border: 1px solid #AD6737;
 }
 td {
-    color: #ECEBF7;
-    min-width:112px;
+    color: #3D3A58;
     padding: 2px 4px;
-    border-bottom: 1px solid #ECEBF7;
+    border: 1px solid #AD6737;
 }
 /*Footer*/
 footer {
